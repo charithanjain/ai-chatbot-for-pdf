@@ -1,0 +1,8 @@
+*.pyc
+.DS_Store
+backup
+data
+venv/
+__pycache__/
+.env
+chroma/
